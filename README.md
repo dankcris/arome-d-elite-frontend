@@ -1,4 +1,4 @@
-# Arome d'elite — Evaluación Parcial 3 (DSY1104 Desarrollo Fullstack II)
+# Arome d'elite — Evaluación Final Transversal (DSY1104 Desarrollo Fullstack II)
 
 Tienda de perfumes con **Next.js + React + Bootstrap 5** (frontend) conectada a un **backend Spring Boot** con base de datos,
 API REST documentada en Swagger y autenticación con **JWT y roles**.
@@ -9,6 +9,7 @@ Integrantes: Tomás González, Matías Noriega, Matías Obreque.
 
 ## Cómo ejecutar todo
 
+0. **XAMPP**: iniciar MySQL y ejecutar `database/arome.sql` (repositorio backend) en phpMyAdmin.
 1. **Backend** (puerto 8080): en `arome-backend` ejecutar `mvn spring-boot:run` (Java 17 o superior).
    Swagger: http://localhost:8080/swagger-ui.html
 2. **Frontend** (puerto 3000): en esta carpeta
@@ -54,7 +55,7 @@ components/MisPedidos    pedidos del usuario (cancelar los pendientes)
 components/admin/*       panel ADMIN: CRUD de productos, pedidos, mensajes de contacto y usuarios
 app/login, app/registro, app/admin, app/mis-pedidos   páginas nuevas
 test/                   122 pruebas (92 % de cobertura de sentencias)
-docs/GUIA_PRESENTACION.md   dónde está cada indicador de la rúbrica y qué decir
+docs/                   ERS, manual de usuario, cobertura, APIs, APIs e integración, guía de presentación
 ```
 
 ## Dónde está cada indicador de la rúbrica (parcial 3)
@@ -67,7 +68,7 @@ docs/GUIA_PRESENTACION.md   dónde está cada indicador de la rúbrica y qué de
 | IE3.3.1 Autenticación JWT con roles | `arome-backend`: `security/JwtService`, `JwtFilter`, `config/SecurityConfig`, `AuthService` |
 | IE3.3.2 Gestión de sesión | `components/AuthProvider.tsx`, `lib/sesion.ts` |
 | IE3.3.3 Restricciones de acceso | `components/RutaProtegida.tsx`, `Navbar.tsx`, `app/admin`, `app/mis-pedidos` |
-| Documentos | Manual de usuario y Documento de integración (entregados aparte) |
+| Documentos | carpeta `docs/` |
 
 ## Qué se mantuvo de los parciales anteriores
 
